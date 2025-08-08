@@ -13,7 +13,7 @@
 
 ## 네이밍 컨벤션
 
-**변수**
+### **변수**
 
 - `camelCase`
 
@@ -42,23 +42,19 @@
 state 상태 변경 함수
 - `set + ~`
 
-api 관련 함수 : `HTTP메서드 + ~`
+api 관련 함수
 - `get + ~`
-- ``
+- `create + ~`
+- `update + ~`
+- `delete + ~`
 
 
-`
-컴포넌트
+**컴포넌트**
 
 파일 이름
-- PascalCase
+- `PascalCase`
 
-ProductCard.jsx
-
-HomePage.jsx
-
-컴포넌트 양식
-
+컴포넌트는 화살표 함수로 통일한다.
 ```
 const Component = () => {
   return <><>
