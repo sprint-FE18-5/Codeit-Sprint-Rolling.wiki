@@ -1,12 +1,49 @@
 # 1️⃣ 팀 규칙 (Ground Rule)
 
 1. 월~토 오전 9시 짧게 데일리 스크럼을 진행한다.
-2. 스크럼 이후 오늘 할 일들을 issue 생성한다.
+2. 스크럼 이후 오늘 할 일들을 issue 생성한다. (생성 시 assignees 본인체크, Rolling-Project 체크)
+<img width="321" height="384" alt="image" src="https://github.com/user-attachments/assets/2d665f3f-0038-414a-b5fc-ee89b2ef394c" />
+
 3. 오후 4시부터 코어타임 1시간을 가진다.
 4. 회의시간이 아닌 프로젝트 관련 대화는 디스코드 프로젝트 스레드에서 한다.
 5. 스레드를 확인한 사람은 👀 표시한다.
+6. 본인이 작업하고 있는 칸반보드는 상시 업데이트한다.
 
 # 2️⃣ Git Branch 전략
+
+## 브랜치
+브랜치는 `main`, `develop`, `feature`
+
+- `main` : 최종 코드 및 배포브랜치
+- `develop` : 기능 개발 통합 브랜치 (feature 브랜치에서 개발 완료된 기능을 병합)
+- `feature` : 개별 기능 개발 브랜치 (작업 단위별로 생성 후 완료 시 develop에 병합)
+
+<img width="601" height="271" alt="image" src="https://github.com/user-attachments/assets/1250e452-b8cc-4499-a033-c633dbc21758" />
+
+
+작업 시작 시
+
+```
+git pull origin develop
+git checkout -b feature/A
+--- 작업 및 커밋 ---
+git push origin feature/A
+
+featureA -> develop  PR 날리기
+```
+## PR 규칙 및 리뷰
+
+### PR 규칙
+- PR 컨벤션에 맞게 기입한다.
+
+PR 컨벤션
+
+
+### 리뷰
+- PR시 리뷰어 설정을 반드시 담당 리뷰어로 설정한다.
+- 담당 리뷰어는 PR마다 바뀐다.
+- 담당 리뷰어가 리뷰를 끝내고 이상이 없으면 merge한다.
+- 다른 사람도 review를 할 수 있다.
 
 
 # 3️⃣ 컨벤션
