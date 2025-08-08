@@ -11,31 +11,49 @@
 ## 네이밍 컨벤션
 
 일반변수
-camelCase
+
+- camelCase
 
 상수
-SNAKE_CASE
+
+- SNAKE_CASE
 
 불린형변수
-camelCase
-- Is~
-- has~
+
+- camelCase
+
+Is~
+
+has~
 
 함수
-camelCase
-- handle~
-- submit~
+
+- camelCase
+
+handle~
+
+submit~
 
 컴포넌트
-PascalCase
-- ProductCard.jsx
-- HomePage.jsx
+- PascalCase
+
+ProductCard.jsx
+
+HomePage.jsx
 
 폴더
+
 - 일반폴더 : kebab-case (components, pages, utils, hooks, store)
 - 컴포넌트,페이지폴더 : PascalCase
 
 파일
-camelCase 혹은 . 으로 구분 (카멜케이스가 좋아보임)
+
+- camelCase 혹은 . 으로 구분 (카멜케이스가 좋아보임)
+
 Api일 때: getProduct.js 혹은 get.product.js
+
 Hooks 일 때 : use~~~.js
+
+## 커밋 컨벤션
+
+## 코드 컨벤션
