@@ -22,11 +22,11 @@
 - `is~`
 - `has~`
 
-**상수**
+### **상수**
 
 - `SNAKE_CASE`
 
-**함수**
+### **함수**
 - `동사 + 목적어` 형태의 `camelCase`
 - 함수는 모두 `화살표 함수`로 통일한다. (`this`를 써야하는 상황 예외)
 
@@ -49,10 +49,7 @@ api 관련 함수
 - `delete + ~`
 
 
-**컴포넌트**
-
-파일 이름
-- `PascalCase`
+### **컴포넌트**
 
 컴포넌트는 화살표 함수로 통일한다.
 ```
@@ -63,35 +60,57 @@ const Component = () => {
 export default Component;
 ```
 
+### **폴더명**
 
+- 일반폴더 : `kebab-case` `(components, pages, utils, hooks, store)`
+- 컴포넌트,페이지폴더 : `PascalCase`
 
-폴더
+### **파일명**
 
-- 일반폴더 : kebab-case (components, pages, utils, hooks, store)
-- 컴포넌트,페이지폴더 : PascalCase
+일반 js파일
+- `camelCase`
 
-파일
+예시 
 
-- camelCase
+api관련: `get + ~ .js`
 
-Api일 때: getProduct.js
+hooks관련: `use + ~.js`
 
-Hooks 일 때 : use~~~.js
+컴포넌트 jsx
+- `PascalCase`
 
-이미지
+예시
+
+`HomePage.jsx`
+
+상수파일(constant)
+
+``
+
+### **이미지**
+
 aseets 폴더에 저장해서 불러온다
-불러올 때 변수이름 camelCase
 
-icName
-bgName
-iconName
+- `camelCase` 
 
-확장자
-
-
+예시 
+- `icName`
+- `bgName`
+- `imgName`
 
 ## 커밋 컨벤션
 
+[깃모지 사용](https://www.npmjs.com/package/gitmojis)
+
+| 태그  |  설명  |
+| - | ------ |
+|Feat |   새로운 기능 추가 |
+|Fix |   버그 수정 |
+|Docs|    문서 내용 변경|
+|Style|    포맷팅, 세미콜론 누락 등 코드 동작에 영향 없는 변경|
+|Refactor|    코드 리팩토링|
+|Test|    테스트 코드 작성|
+|Chore|    빌드 수정, 패키지 설정 등 운영 코드 변경이 없는 작업|
 
 
 ## 코드 컨벤션
@@ -112,9 +131,8 @@ prettier 설정
 ```
 
 # 4️⃣ 기술 스택
-CSS
-- tailwind
-
-API
+- TailwindCss
+- React
 - axios
+- 
 
