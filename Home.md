@@ -8,6 +8,7 @@
 4. 회의시간이 아닌 프로젝트 관련 대화는 디스코드 프로젝트 스레드에서 한다.
 5. 스레드를 확인한 사람은 👀 표시한다.
 6. 본인이 작업하고 있는 칸반보드는 상시 업데이트한다.
+<img width="1432" height="578" alt="image" src="https://github.com/user-attachments/assets/ee7da10d-0493-4a91-8b45-5c321927ca16" />
 
 # 2️⃣ Git Branch 전략
 
@@ -36,7 +37,28 @@ featureA -> develop  PR 날리기
 ### PR 규칙
 - PR 컨벤션에 맞게 기입한다.
 
-PR 컨벤션
+**PR 컨벤션**
+- PR 제목은 `[issue번호] + issue 제목` 으로 기입한다.
+- 리뷰어를 설정한다.
+```
+
+🔀 PR 내용 요약
+어떤 작업을 했는지 간단하게 설명
+
+✅ 작업 내용 상세
+기능 설명
+어떤 이슈를 해결했는지
+변경 사항이 사용자에게 어떻게 보이는지
+
+📷 스크린샷 (UI 변경 시)
+📌 참고 사항
+리뷰 시 유의할 점, 남겨둔 TODO 등
+
+🤝 관련 이슈
+관련된 issue 번호 또는 작업 흐름
+```
+
+<img width="850" height="574" alt="image" src="https://github.com/user-attachments/assets/322677ac-3fe3-4606-a3a0-87ea2f2aa890" />
 
 
 ### 리뷰
