@@ -25,11 +25,13 @@
 
 - camelCase
 
-Is~
-
+is~
 has~
 
 함수
+함수 형식 : 화살표 함수로 통일합니다. (this)
+
+함수 이름
 
 - camelCase
 
@@ -37,12 +39,27 @@ handle~
 
 submit~
 
+
 컴포넌트
+
+파일 이름
 - PascalCase
 
 ProductCard.jsx
 
 HomePage.jsx
+
+컴포넌트 양식
+
+```
+const Component = () => {
+  return <><>
+};
+
+export default Component;
+```
+
+
 
 폴더
 
@@ -51,14 +68,48 @@ HomePage.jsx
 
 파일
 
-- camelCase 혹은 . 으로 구분 (카멜케이스가 좋아보임)
+- camelCase
 
-Api일 때: getProduct.js 혹은 get.product.js
+Api일 때: getProduct.js
 
 Hooks 일 때 : use~~~.js
 
+이미지
+aseets 폴더에 저장해서 불러온다
+불러올 때 변수이름 camelCase
+
+icName
+bgName
+iconName
+
+확장자
+
+
+
 ## 커밋 컨벤션
 
+
+
 ## 코드 컨벤션
+ESLint, Prettier
+
+prettier 설정
+
+```
+  "singleQuote": "false",
+  "semi": "true",
+  "useTabs": "false",
+  "tabWidth": 2,
+  "trailingComma": "all",
+  "printWidth": 120,
+  "arrowParens": "avoid",
+  "endOfLine": "auto"
+```
 
 # 4️⃣ 기술 스택
+CSS
+- tailwind
+
+API
+- axios
+
