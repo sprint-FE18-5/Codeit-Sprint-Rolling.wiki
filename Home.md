@@ -13,33 +13,41 @@
 
 ## 네이밍 컨벤션
 
-일반변수
+**변수**
 
-- camelCase
+- `camelCase`
 
-상수
+**불린형 변수일 때**
 
-- SNAKE_CASE
+- `is~`
+- `has~`
 
-불린형변수
+**상수**
 
-- camelCase
+- `SNAKE_CASE`
 
-is~
-has~
+**함수**
+- `동사 + 목적어` 형태의 `camelCase`
+- 함수는 모두 `화살표 함수`로 통일한다. (`this`를 써야하는 상황 예외)
 
-함수
-함수 형식 : 화살표 함수로 통일합니다. (this)
+**함수 예시**
 
-함수 이름
+핸들러 관련 함수
+- `handleClick + ~`
+- `handleChange + ~`
 
-- camelCase
+폼 관련 함수
+- `submit + ~`
 
-handle~
+state 상태 변경 함수
+- `set + ~`
 
-submit~
+api 관련 함수 : `HTTP메서드 + ~`
+- `get + ~`
+- ``
 
 
+`
 컴포넌트
 
 파일 이름
@@ -91,6 +99,7 @@ iconName
 
 
 ## 코드 컨벤션
+
 ESLint, Prettier
 
 prettier 설정
