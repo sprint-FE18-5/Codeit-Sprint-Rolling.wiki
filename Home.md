@@ -1,1 +1,41 @@
-Welcome to the Codeit-Sprint-Rolling wiki!
+# 1️⃣ 팀 규칙 (Ground Rule)
+
+1. 월~토 오전 9시 짧게 데일리 스크럼을 진행한다.
+2. 스크럼 이후 오늘 할 일들을 issue 생성한다.
+3. 오후 4시부터 코어타임 1시간을 가진다.
+
+# 2️⃣ Git Branch 전략
+
+# 3️⃣ 컨벤션
+
+## 네이밍 컨벤션
+
+일반변수
+camelCase
+
+상수
+SNAKE_CASE
+
+불린형변수
+camelCase
+- Is~
+- has~
+
+함수
+camelCase
+- handle~
+- submit~
+
+컴포넌트
+PascalCase
+- ProductCard.jsx
+- HomePage.jsx
+
+폴더
+- 일반폴더 : kebab-case (components, pages, utils, hooks, store)
+- 컴포넌트,페이지폴더 : PascalCase
+
+파일
+camelCase 혹은 . 으로 구분 (카멜케이스가 좋아보임)
+Api일 때: getProduct.js 혹은 get.product.js
+Hooks 일 때 : use~~~.js
