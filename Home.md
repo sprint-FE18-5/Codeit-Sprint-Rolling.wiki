@@ -4,7 +4,7 @@
 2. 스크럼 이후 오늘 할 일들을 issue 생성한다. (생성 시 assignees 본인체크, Rolling-Project 체크)
 <img width="321" height="384" alt="image" src="https://github.com/user-attachments/assets/2d665f3f-0038-414a-b5fc-ee89b2ef394c" />
 
-3. 오후 4시부터 코어타임 1시간을 가진다.
+3. 오후 4시부터 코어타임 2시간을 가진다.
 4. 회의시간이 아닌 프로젝트 관련 대화는 디스코드 프로젝트 스레드에서 한다.
 5. 스레드를 확인한 사람은 👀 표시한다.
 6. 본인이 작업하고 있는 칸반보드는 상시 업데이트한다.
@@ -103,8 +103,8 @@ state 상태 변경 함수
 
 api 관련 함수
 - `get + ~`
-- `create + ~`
-- `update + ~`
+- `post + ~`
+- `put/patch + ~`
 - `delete + ~`
 
 
@@ -168,7 +168,6 @@ aseets 폴더에 저장해서 불러온다
 |Docs|    문서 내용 변경|
 |Style|    포맷팅, 세미콜론 누락 등 코드 동작에 영향 없는 변경|
 |Refactor|    코드 리팩토링|
-|Test|    테스트 코드 작성|
 |Chore|    빌드 수정, 패키지 설정 등 운영 코드 변경이 없는 작업|
 
 
@@ -187,6 +186,9 @@ prettier 설정
   "printWidth": 120,
   "arrowParens": "avoid",
   "endOfLine": "auto"
+  "bracketSpacing": true,
+  "jsxSingleQuote": false,
+  "proseWrap": "preserve",
 ```
 
 # 4️⃣ 기술 스택
