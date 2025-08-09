@@ -65,6 +65,10 @@ featureA -> develop  PR 날리기
 - PR시 반드시 리뷰어 2명을 설정하고 스레드에 태그한다.
 - 리뷰어가 도저히 시간이 안나면 양해를 구하고 리뷰어 교체를 요청한다
 - 두명의 리뷰어 모두 리뷰를 approve 하면 마지막 리뷰어가 merge한다.
+- PR 승인 이후 새로운 커밋이 해당 PR에 추가되면 이전 승인 무효화처리한다.
+
+<img width="714" height="236" alt="image" src="https://github.com/user-attachments/assets/009b09b5-e776-4e25-9e57-d80ab7d48dde" />
+
 
 # 3️⃣ 컨벤션
 
