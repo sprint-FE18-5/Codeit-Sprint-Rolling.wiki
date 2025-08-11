@@ -35,11 +35,23 @@ featureA -> develop  PR 날리기
 ## PR 규칙 및 리뷰
 
 ### PR 규칙
-- PR 컨벤션에 맞게 기입한다.
+- PR 컨벤션에 맞게 작성한다.
 
+### RuleSet Branch
+
+**develop PR Rules**
+- [x] Restrict deletions
+- [x] Require a pull request before merging (Required Approve : 2)
+- [x] Dismiss stale pull request approvals when new commits are pushed
+- [x] Block force pushes
+
+**main, develop push rules**
+- [x] Restrict deletions
+- [x] Require a pull request before merging
+- [x] Block force pushes
 **PR 컨벤션**
-- PR 제목은 `[issue번호] + issue 제목` 으로 기입한다.
-- 리뷰어를 설정한다.
+- [x] PR 제목은 `[issue번호] + issue 제목` 으로 기입한다.
+- [x] 리뷰어를 설정한다.
 ```
 
 🔀 PR 내용 요약
@@ -66,8 +78,6 @@ featureA -> develop  PR 날리기
 - 리뷰어가 도저히 시간이 안나면 양해를 구하고 리뷰어 교체를 요청한다
 - 두명의 리뷰어 모두 리뷰를 approve 하면 마지막 리뷰어가 merge한다.
 - PR 승인 이후 새로운 커밋이 해당 PR에 추가되면 이전 승인 무효화처리한다.
-
-<img width="714" height="236" alt="image" src="https://github.com/user-attachments/assets/009b09b5-e776-4e25-9e57-d80ab7d48dde" />
 
 
 # 3️⃣ 컨벤션
