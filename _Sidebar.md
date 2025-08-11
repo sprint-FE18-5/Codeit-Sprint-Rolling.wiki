@@ -1,1 +1,1 @@
-- [20250812 회의록](https://iamsuuya.notion.site/24823e7613b581c899b8e9638c4b07b7?source=copy_link)
+# [20250812 회의록](https://iamsuuya.notion.site/24c23e7613b580779811f1e7c794abf9)
