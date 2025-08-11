@@ -198,6 +198,6 @@ prettier 설정
 # 4️⃣ 기술 스택
 - TailwindCss
 - React
+- React-Router
 - axios
-- 
 
