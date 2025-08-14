@@ -123,7 +123,7 @@ api 관련 함수
 ### **컴포넌트**
 
 컴포넌트는 화살표 함수로 통일한다.
-```
+```javascript
 const Component = () => {
   return <><>
 };
@@ -191,7 +191,7 @@ ESLint, Prettier
 
 prettier 설정
 
-```
+```javascript
   "singleQuote": "false",
   "semi": "true",
   "useTabs": "false",
